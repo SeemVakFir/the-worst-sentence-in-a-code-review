@@ -1,3 +1,13 @@
+## Badges
+
+[![make.fun bounty](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+
+![Rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/SeemVakFir/the-worst-sentence-in-a-code-review/rank.svg)
+
+![Reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/SeemVakFir/the-worst-sentence-in-a-code-review/reward.svg)
+
+[View the bounty on make.fun](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+
 # The Worst Sentence in a Code Review
 
 Entry for the make.fun bounty **"The Worst Sentence in a Code Review"**
